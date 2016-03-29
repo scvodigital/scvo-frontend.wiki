@@ -1,3 +1,5 @@
+# Documentation
+
 ## Structure
 * [Content Types](https://github.com/scvodigital/platform/wiki/Content_Types)
 * [Content Taxonomies](https://github.com/scvodigital/platform/wiki/Content_Taxonomies)
