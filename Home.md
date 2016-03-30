@@ -1,3 +1,7 @@
+# Brief 
+
+* [Working Brief](https://github.com/scvodigital/platform/wiki/Working-Brief)
+
 # Documentation
 
 ## Structure
