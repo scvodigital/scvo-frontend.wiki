@@ -20,5 +20,10 @@
     * _TBC - not currently in Salesforce_
 * Staff
     * _Not sure if HR data is in Salesforce yet?_
-* Surveys
-    * _How should these be managed?_
+* Consultation/Survey
+    * _How should these be managed? (Current setup is to use SurveyMonkey so there may be resistance by staff used to doings that way)._
+* Service enquiries
+    * _To cover Payroll, Credit Union, Info Service and Office Space._
+
+
+
