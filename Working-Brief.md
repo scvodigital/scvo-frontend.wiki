@@ -94,18 +94,23 @@ How to we keep a focus on quality content while sharing ownership more broadly?
 There are four main audience profiles. 
 
 **Doers**
+
 They want practical resources to help people run their organisation – information, events, funding, training, services & deals, professional networks etc. 
 
-**Job Smarts **
+**Job Smarts**
+
 Current/prospective employers, employment advisors, students and job seekers are all regular visitors to our site, looking for opportunities and resources (such as application forms). 
 Includes non-sector visitors interested in our employability programmes make up a large proportion of visits to the site. 
 
-**Newbies **
+**Newbies**
 
 A large proportion of people visiting our website want to “set up a charity”. This section guides people who are new to the sector through setting up a not-for-profit organisation and the options available to them. 
 
 **Political animals**
+
 Focus on current affairs activity – welfare cuts, public service reform, referendum etc. Relevant to the sector, media, MSPs and activists - campaigning, news, policy. 
+
+*
 
 Doers and Job Smarts are the main visitors to the current site. 
 
@@ -114,7 +119,9 @@ Newbies and Political animals are less prevalent but are key audiences for us.
 #SCVO's mission and key objectives 
 (in the context of our web presence) 
  
-We exist to connect, support and represent the third sector in Scotland. Our stakeholders include charities, voluntary organisations and social enterprises, and by extension sections of the public, such as job seekers via the Community Jobs Scotland programme.  
+SCVO connects, supports and represents the third sector in Scotland. 
+
+Our stakeholders include charities, voluntary organisations and social enterprises; and by extension sections of the public such as job seekers via the Community Jobs Scotland programme.  
  
 SCVO's vision is of a fair and just society in Scotland, where the role, contribution and potential of the third sector is valued and understood.  
  
@@ -152,19 +159,29 @@ We need to make it easy for visitors to find what they need and do what they nee
 #Goals 
  
 Represent all of SCVO's platforms in one place, under a coherent style.  
+
 Make it easy for people to engage with us. 
+
 Make it easier for us to promote key service areas, such as CJS. 
+
 Make it easy for people to become members of SCVO.  
+
 Allow us to accurately follow user journeys. 
+
 Provide opportunities for feedback – e.g. open up comments on blogs. 
  
 #KPIs 
  
 Increased membership 
+
 Increase in number of CJS job opportunities 
+
 Increase in number of CJS job applications 
+
 Increase in charity awards applications and enquiries 
+
 Increase in Gathering sales and enquiries 
+
 Increase in users seeking info on running charities
  
 (need to set some figures against these) 
@@ -172,23 +189,29 @@ Increase in users seeking info on running charities
 #Target Audiences 
  
 Third sector staff and volunteers – in search of info, support and events 
+
 Policy makers – in search of information, wanting to engage 
+
 Job seekers – to apply for jobs.  
  
-(We need to consider which, if any, of these are more important for us to reach.) 
+We need to consider which, if any, of these are more important for us to reach.
  
 #Marketing 
  
-The website is a core element in our marketing profile. 
+The website is a core element in our marketing profile. #
+
 SCVO website is well represented in current SEO but opportunities for improvement should be looked at. 
  
 #Content 
  
-Broadly speaking, the SCVO website needs to show info on  
+Broadly speaking, the SCVO website needs to show info on: 
  
 Events 
+
 CJS 
+
 Running charities 
+
 Policy  
  
 A content audit will be needed in each of these areas. 
@@ -204,8 +227,13 @@ SCVO does not have clear brand guidelines. We have an opportunity to correct thi
 #Project team 
 
 Director (David) 
+
 Web manager (Calum) 
+
 Web developer (Matt) 
+
 Head of comms (Ann) 
+
 Digital and social media (Jordan) 
+
 Design (John)
