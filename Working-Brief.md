@@ -117,7 +117,6 @@ Doers and Job Smarts are the main visitors to the current site.
 Newbies and Political animals are less prevalent but are key audiences for us. 
   
 #SCVO's mission and key objectives 
-(in the context of our web presence) 
  
 SCVO connects, supports and represents the third sector in Scotland. 
 
@@ -127,7 +126,7 @@ SCVO's vision is of a fair and just society in Scotland, where the role, contrib
  
 SCVO's mission is to support people to take voluntary action to help themselves and others, and to bring about social change.  
  
-**SCVO's Strategic priorities  **
+SCVO's Strategic priorities:
 
 We support voluntary organisations to achieve their work 
 We promote and support the shared interests of the third sector 
@@ -222,7 +221,7 @@ We need to consider how we represent the other sites, such as Good HQ, Goodmoves
  
 #Creative style guidance 
  
-SCVO does not have clear brand guidelines. We have an opportunity to correct this by using the new site to set a clear and coherent identity for the organisation. But the look and feel of other core sites, such as Good HQ and Goodmoves needs to be factored in. Should be, for example, roll out a single set of fonts and colours across all the sites?  
+SCVO does not have clear brand guidelines. We have an opportunity to correct this by using the new site to establish a coherent identity for the organisation. But the look and feel of other core sites, such as Good HQ and Goodmoves needs to be factored in. Should we, for example, roll out a single set of fonts and colours across all the sites?  
  
 #Project team 
 
