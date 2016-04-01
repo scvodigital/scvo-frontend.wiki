@@ -1,9 +1,9 @@
 ### Drupal
 * Pages
 * Blog posts
-* Policy/longform posts
+* Policy post
     * _include attached files_
-* Campaigns
+* Campaign
     * _TBC - could be a category but requires additional fields_
 * Services
     * _TBC - as above_
@@ -19,7 +19,7 @@
     * _TBC - not currently in Salesforce_
 * Staff
     * _Not sure if HR data is in Salesforce yet?_
-* Consultation/Survey
-    * _How should these be managed? (Current setup is to use SurveyMonkey so there may be resistance by staff used to doings that way)._
+* Consultation
+    * _How should this be managed? Current setup is to use SurveyMonkey so there may be resistance by staff used to doings that way._
 * Service enquiries
     * _To cover Payroll, Credit Union, Info Service and Office Space_
