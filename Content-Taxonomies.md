@@ -44,7 +44,6 @@ Scottish Charity Awards
 * Voting
 
 Funding
-*
 
 Running your organisation
 * Charity finance
