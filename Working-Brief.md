@@ -151,10 +151,6 @@ Let people take part in  events.
  
 Let people become members. 
  
-Goals and KPIs of website redevelopment 
- 
-We need to make it easy for visitors to find what they need and do what they need to do. 
- 
 #Goals 
  
 Represent all of SCVO's platforms in one place, under a coherent style.  
