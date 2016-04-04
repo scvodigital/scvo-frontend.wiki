@@ -133,7 +133,7 @@ We promote and support the shared interests of the third sector
 We connect people with ways to get involved with their communities 
 As an organisation we will continually learn, develop and enhance our own effectiveness 
  
-**Our key objectives include** 
+**Our key objectives in the context of the website redevelopment include** 
  
 Getting young people and people in vulnerable groups into jobs with charities via the Community Jobs Scotland Scheme. 
  
