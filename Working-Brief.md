@@ -1,6 +1,6 @@
-##Background 
+## Background 
  
-###Why do we need a new website? 
+### Why do we need a new website? 
  
 The current site is dated and limited in what it can do.
 
@@ -8,7 +8,7 @@ It is unresponsive and hampered by accessibility issues.
 
 It has no clear focus.
   
-###What problems are we having with the current website? 
+### What problems are we having with the current website? 
  
 We have too many websites representing different parts of the organisation. These need to be reworked, brought together and/or retired. 
 
