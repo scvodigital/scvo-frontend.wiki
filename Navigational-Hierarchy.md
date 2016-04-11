@@ -1,3 +1,21 @@
+### Top-level Navigation Structure
+
+Current website top-level navigation:
+
+* Running your organisation
+* News, campaigns & policy
+* Jobs & employability
+* Setting up a charity
+
+Prototype top-level navigation:
+
+* Running a charity
+* Third sector jobs
+* Policy & news
+* Events & campaigns 
+* Support
+* About us
+
 ### Full Navigation Structure
 
 *   [Running your organisation](http://www.scvo.org.uk/running-your-organisation/)
