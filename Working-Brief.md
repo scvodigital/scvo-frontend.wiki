@@ -2,35 +2,26 @@
  
 ### Why do we need a new website? 
  
-The current site is dated and limited in what it can do.
-
-It is unresponsive and hampered by accessibility issues.
-
-It has no clear focus.
+* The current site is dated and limited in what it can do.
+* It is unresponsive and hampered by accessibility issues.
+* It has no clear focus.
   
 ### What problems are we having with the current website? 
  
-We have too many websites representing different parts of the organisation. These need to be reworked, brought together and/or retired. 
-
-Parts of the current site are failing, such as pdf downloads on longform posts.
+We have too many websites representing different parts of the organisation. These need to be reworked, brought together and/or retired. Parts of the current site are failing, such as PDF downloads on longform posts.
 
 ### How important is our website to our overall marketing and communications strategy? 
  
-Very important. Social and digital media are core parts of our asset mix.  
-
-Many of our stakeholders interact with the various arms of SCVO work through its websites. 
-
-We encourage digital first. So we need to set a good example. 
+* Very important. Social and digital media are core parts of our asset mix.  
+* Many of our stakeholders interact with the various arms of SCVO work through its websites. 
+* We encourage digital first. So we need to set a good example. 
  
-###What do we need the new website to do? 
+### What do we need the new website to do? 
  
-Demonstrate and effectively engage stakeholders with the range of services and opportunities we provide. 
-
-Let us target our work more effectively and gain a better understanding of what our stakeholders want from us.  
-
-Be adaptable to emerging technological and strategic developments. 
-
-Show that we are a digital leader. 
+* Demonstrate and effectively engage stakeholders with the range of services and opportunities we provide. 
+* Let us target our work more effectively and gain a better understanding of what our stakeholders want from us.  
+* Be adaptable to emerging technological and strategic developments. 
+* Show that we are a digital leader. 
   
 ## Reconsidering SCVO's digital presence 
 (These notes are taken from a discussion paper shared between policy, digital and comms staff in Sept 2015.)
@@ -67,21 +58,17 @@ The quality of content varies, and we lack time and resource to look at new and 
 
 To summarise, there are strategic, technical and cultural issues to address and we need a plan to look at all three. 
   
-###Things we need to consider
+### Things we need to consider
  
-What does SCVO (as an organisation, as teams of people working on different work strands and with different priorities) need from our digital presence?  
-
-What do our current audiences want from SCVO’s digital presence? 
-
-How to we balance the push/pull of what we want to ‘say’ with what people want to ‘hear’? 
-
-How do we change SCVO’s culture to embed communication, including digital comms, as a priority within team across the organisation?  
-
-How to we keep a focus on quality content while sharing ownership more broadly? 
+* What does SCVO (as an organisation, as teams of people working on different work strands and with different priorities) need from our digital presence?  
+* What do our current audiences want from SCVO’s digital presence? 
+* How to we balance the push/pull of what we want to ‘say’ with what people want to ‘hear’? 
+* How do we change SCVO’s culture to embed communication, including digital comms, as a priority within team across the organisation?  
+* How to we keep a focus on quality content while sharing ownership more broadly? 
  
-###Our audiences (based on google analytics): 
+### Our audiences (based on Google Analytics): 
 
-There are four main audience profiles. 
+There are four main audience profiles:
 
 **Doers**
 
