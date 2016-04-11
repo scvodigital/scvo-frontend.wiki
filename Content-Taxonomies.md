@@ -1,4 +1,6 @@
-###Taxonomies
+## Taxonomies
+
+### Categories (Posts, Events)
 
 Policy
 * Briefings
@@ -10,38 +12,6 @@ Policy
 Campaign
 * Subject
 * Assets
-
-Events
-* Event category 
-* Event type
-* Event exhibitor
-* Event host
-* Event location
-* Special dietary requirements (events)
-* Special access requirements (events)
-* Trainers
-
-About
-* Offices
-* Staff
-* Teams
-* Contact
-* Address
-* AGM
-* AGM voting
-* SCVO Board
-* Accounts
-* Annual Review
-* Strategy
-
-Scottish Charity Awards
-* Categories
-* Applications
-* Bookings
-* Winners
-* Finalists
-* Sponsors
-* Voting
 
 Funding
 
@@ -76,3 +46,38 @@ Digital
 * Digital Participation
 * SCVO Labs
 * Digital Charter
+
+### Event Categories
+
+* Event category 
+* Event type
+* Event exhibitor
+* Event host
+* Event location
+* Special dietary requirements (events)
+* Special access requirements (events)
+
+### Awards Categories (Awards)
+
+* Applications
+* Bookings
+* Winners
+* Finalists
+* Sponsors
+* Voting
+
+### Department (Staff)
+
+* Change
+* Connect
+
+### Office (Staff)
+
+* Edinburgh MTC
+* Edinburgh HH
+* Glasgow
+* Inverness
+
+### Tags
+
+_TBC_
