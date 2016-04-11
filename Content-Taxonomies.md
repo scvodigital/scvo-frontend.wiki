@@ -1,6 +1,6 @@
 ## Taxonomies
 
-### Categories (Posts, Events)
+### Categories (Posts)
 
 Policy
 * Briefings
@@ -78,6 +78,6 @@ Digital
 * Glasgow
 * Inverness
 
-### Tags
+### Tags (Posts, Events)
 
 _TBC_
