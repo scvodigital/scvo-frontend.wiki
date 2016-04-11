@@ -14,7 +14,7 @@ We have too many websites representing different parts of the organisation. Thes
 
 Parts of the current site are failing, such as pdf downloads on longform posts.
 
-###How important is our website to our overall marketing and communications strategy? 
+### How important is our website to our overall marketing and communications strategy? 
  
 Very important. Social and digital media are core parts of our asset mix.  
 
@@ -32,36 +32,26 @@ Be adaptable to emerging technological and strategic developments.
 
 Show that we are a digital leader. 
   
-#Reconsidering SCVO’s digital presence 
+## Reconsidering SCVO's digital presence 
 (These notes are taken from a discussion paper shared between policy, digital and comms staff in Sept 2015.)
  
-###Current SCVO websites: 
+### Current SCVO websites: 
 
-scvo.org.uk 
+* scvo.org.uk 
+* goodmoves.org.uk 
+* getinvolved.org.uk 
+* thirdforcenews.org.uk 
+* fundingscotland.com 
+* gatherscotland.org.uk 
+* scvoevidencelibrary.org.uk 
+* futureofscotland.org 
+* fairwayshouse.org.uk 
+* digital.scvo.org.uk 
+* jobs.scvo.org.uk 
 
-goodmoves.org.uk 
-
-getinvolved.org.uk 
-
-thirdforcenews.org.uk 
-
-fundingscotland.com 
-
-gatherscotland.org.uk 
-
-scvoevidencelibrary.org.uk 
-
-futureofscotland.org 
-
-fairwayshouse.org.uk 
-
-digital.scvo.org.uk 
-
-Jobs.scvo.org.uk 
-
-(NB there may be others)
+(there may be others...)
  
-###Why we want to change SCVO’s digital presence
+### Why we want to change SCVO’s digital presence
 
 There’s a lack of clarity around how we present SCVO externally. We’re a diverse organisation and we tend to focus too much on the detail of what we do. But what’s our elevator pitch? And where does our digital presence fit into an overall strategy of telling our story? 
 
@@ -110,13 +100,13 @@ A large proportion of people visiting our website want to “set up a charity”
 
 Focus on current affairs activity – welfare cuts, public service reform, referendum etc. Relevant to the sector, media, MSPs and activists - campaigning, news, policy. 
 
-*
+-- 
 
 Doers and Job Smarts are the main visitors to the current site. 
 
 Newbies and Political animals are less prevalent but are key audiences for us. 
   
-#SCVO's mission and key objectives 
+## SCVO's mission and key objectives 
  
 SCVO connects, supports and represents the third sector in Scotland. 
 
@@ -128,86 +118,62 @@ SCVO's mission is to support people to take voluntary action to help themselves 
  
 SCVO's Strategic priorities:
 
-We support voluntary organisations to achieve their work 
-We promote and support the shared interests of the third sector 
-We connect people with ways to get involved with their communities 
-As an organisation we will continually learn, develop and enhance our own effectiveness 
+* We support voluntary organisations to achieve their work 
+* We promote and support the shared interests of the third sector 
+* We connect people with ways to get involved with their communities 
+* As an organisation we will continually learn, develop and enhance our own effectiveness 
  
-**Our key objectives in the context of the website redevelopment include** 
+## Our key objectives in the context of the website redevelopment include
  
-Getting young people and people in vulnerable groups into jobs with charities via the Community Jobs Scotland Scheme. 
+* Getting young people and people in vulnerable groups into jobs with charities via the Community Jobs Scotland Scheme. 
+* Rolling out Good HQ as a trust and engagement platform for the sector.  
+* Running big showcase events for the third sector, including the Gathering and the Scottish Charity Awards. 
+* Influencing governments on behalf of the third sector. 
+* Providing trusted information on running charities to our members and the wider sector. 
+* Let people apply for jobs through our site. 
+* Let people take part in  events. 
+* Let people become members. 
  
-Rolling out Good HQ as a trust and engagement platform for the sector.  
+## Goals 
  
-Running big showcase events for the third sector, including the Gathering and the Scottish Charity Awards. 
+* Represent all of SCVO's platforms in one place, under a coherent style.  
+* Make it easy for people to engage with us. 
+* Make it easier for us to promote key service areas, such as CJS. 
+* Make it easy for people to become members of SCVO.  
+* Allow us to accurately follow user journeys. 
+* Provide opportunities for feedback – e.g. open up comments on blogs. 
  
-Influencing governments on behalf of the third sector. 
+## KPIs 
  
-Providing trusted information on running charities to our members and the wider sector. 
- 
-Let people apply for jobs through our site. 
- 
-Let people take part in  events. 
- 
-Let people become members. 
- 
-#Goals 
- 
-Represent all of SCVO's platforms in one place, under a coherent style.  
-
-Make it easy for people to engage with us. 
-
-Make it easier for us to promote key service areas, such as CJS. 
-
-Make it easy for people to become members of SCVO.  
-
-Allow us to accurately follow user journeys. 
-
-Provide opportunities for feedback – e.g. open up comments on blogs. 
- 
-#KPIs 
- 
-Increased membership 
-
-Increase in number of CJS job opportunities 
-
-Increase in number of CJS job applications 
-
-Increase in charity awards applications and enquiries 
-
-Increase in Gathering sales and enquiries 
-
-Increase in users seeking info on running charities
+* Increased membership 
+* Increase in number of CJS job opportunities 
+* Increase in number of CJS job applications 
+* Increase in charity awards applications and enquiries 
+* Increase in Gathering sales and enquiries 
+* Increase in users seeking info on running charities
  
 (need to set some figures against these) 
  
-#Target Audiences 
+## Target Audiences 
  
-Third sector staff and volunteers – in search of info, support and events 
-
-Policy makers – in search of information, wanting to engage 
-
-Job seekers – to apply for jobs.  
+* Third sector staff and volunteers – in search of info, support and events 
+* Policy makers – in search of information, wanting to engage 
+* Job seekers – to apply for jobs.  
+* We need to consider which, if any, of these are more important for us to reach.
  
-We need to consider which, if any, of these are more important for us to reach.
+## Marketing 
  
-#Marketing 
+* The website is a core element in our marketing profile.
+* SCVO website is well represented in current SEO but opportunities for improvement should be looked at. 
  
-The website is a core element in our marketing profile. #
-
-SCVO website is well represented in current SEO but opportunities for improvement should be looked at. 
- 
-#Content 
+## Content 
  
 Broadly speaking, the SCVO website needs to show info on: 
  
-Events 
-
-CJS 
-
-Running charities 
-
-Policy  
+* Events 
+* CJS 
+* Running charities 
+* Policy  
  
 A content audit will be needed in each of these areas. 
  
@@ -215,20 +181,15 @@ We will have to decide who will be responsible for the creation and curation of 
  
 We need to consider how we represent the other sites, such as Good HQ, Goodmoves etc. 
  
-#Creative style guidance 
+## Creative style guidance 
  
 SCVO does not have clear brand guidelines. We have an opportunity to correct this by using the new site to establish a coherent identity for the organisation. But the look and feel of other core sites, such as Good HQ and Goodmoves needs to be factored in. Should we, for example, roll out a single set of fonts and colours across all the sites?  
  
-#Project team 
+## Project team 
 
-Director (David) 
-
-Web manager (Calum) 
-
-Web developer (Matt) 
-
-Head of comms (Ann) 
-
-Digital and social media (Jordan) 
-
-Design (John)
+* Director (David) 
+* Web manager (Calum) 
+* Web developer (Matt) 
+* Head of comms (Ann) 
+* Digital and social media (Jordan) 
+* Design (John)
