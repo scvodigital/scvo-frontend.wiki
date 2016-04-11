@@ -5,9 +5,9 @@
 # Documentation
 
 ## Structure
+* [Navigational Hierarchy](https://github.com/scvodigital/platform/wiki/Navigational-Hierarchy)
 * [Content Types](https://github.com/scvodigital/platform/wiki/Content-Types)
 * [Content Taxonomies](https://github.com/scvodigital/platform/wiki/Content-Taxonomies)
-* [Navigational Hierarchy](https://github.com/scvodigital/platform/wiki/Navigational-Hierarchy)
 
 ## Guidance
 * [Content Guide](https://github.com/scvodigital/platform/wiki/Content-Guide)
