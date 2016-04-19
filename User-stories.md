@@ -24,6 +24,8 @@ A large proportion of people visiting our website want to “set up a charity”
 
 1. Martin and a couple of his friends want to set up a small charity to help young people in Orkney take part in outdoors activities. They have some idea of what is required, but need some proper guidance on writing a constitution, putting a board together, record keeping - all the basic requirements for running a small charity in Scotland. Martin has heard that SCVO should be able to help, so he's going to have a look at our website tonight.
 
+2. Jessica works for a grassroots charity in the Borders. She has heard that SCVO offers free membership for organisations like hers and wants to find out about the benefits of becoming a member, and if it sounds good, she will apply. She has never visited the SCVO website before. 
+
 ## Political animals
 
 Focus on current affairs activity – welfare cuts, public service reform, referendum etc. Relevant to the sector, media, MSPs and activists - campaigning, news, policy.
