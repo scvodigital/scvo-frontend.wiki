@@ -1,4 +1,4 @@
-# SCVO Website Style Guide
+# Website style guide
 
 ## Headings
 
