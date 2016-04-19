@@ -27,7 +27,7 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 * Spell out in full at first use, followed by acronym in brackets; thereafter use acronym only. eg Scottish Council for Voluntary Organisation (SCVO). 
 
 ## Describing the third sector
-Civil society, never civic society.
+* Civil society, never civic society.
 
 ## Titles
 * Do not italicise or put in quotes the titles of books, reports, TV programmes.
@@ -46,7 +46,7 @@ Civil society, never civic society.
 ## Blogs
 * Headlines 60 characters or less, ideally eight words.
 * Subheadings 140 characters or less.
-* Aim for wordcount of 500
+* Aim for word count of 500
 * Maximum word count of 700.
 * See SCVO blog guidelines for more information.
 
