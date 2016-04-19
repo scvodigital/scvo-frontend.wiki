@@ -8,6 +8,11 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 * Subtitles and formatted with Heading 2.
 * Section Headings, such as Introduction, Findings, Conclusion are formatted with Heading 3.
 
+## Spacing
+
+* Include only a single space after a full stop.
+* Break up blocks of text - reading online is not the same as from a report. Even if the text is from a report, break it up when transferring to the website.
+
 ## Lists 
 * Bullet and number lists are not punctuated or capitalised unless a list item begins with a proper noun.
 
@@ -19,7 +24,7 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 * See Section Headings advice under Headings
 
 ## Acronyms 
-*Spell in full at first use, followed by acronym in brackets; thereafter use acronym only. eg Scottish Council for Voluntary Organisation (SCVO). 
+* Spell out in full at first use, followed by acronym in brackets; thereafter use acronym only. eg Scottish Council for Voluntary Organisation (SCVO). 
 
 ## Describing the third sector
 Civil society, never civic society.
