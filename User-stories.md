@@ -1,7 +1,5 @@
 # User stories
 
-We have created two user stories for each of our audience profiles.
-
 ## Doers
 
 They want practical resources to help people run their organisation – information, events, funding, training, services & deals, professional networks etc.
@@ -26,9 +24,10 @@ A large proportion of people visiting our website want to “set up a charity”
 
 1. Martin and a couple of his friends want to set up a small charity to help young people in Orkney take part in outdoors activities. They have some idea of what is required, but need some proper guidance on writing a constitution, putting a board together, record keeping - all the basic requirements for running a small charity in Scotland. Martin has heard that SCVO should be able to help, so he's going to have a look at our website tonight.
 
-2. 
-
 Political animals
 
 Focus on current affairs activity – welfare cuts, public service reform, referendum etc. Relevant to the sector, media, MSPs and activists - campaigning, news, policy.
 
+1. Karl is a policy officer for a major Scottish charity. He wants to find out about SCVO's latest policy work around open government and human rights. He also wants to find out how he can become more engaged with the third sector public affairs community in Scotland, namely by joining the Policy Officers network and perhaps contributing blogs.
+
+2. Tracey is a researcher for an MSP. She is based at Holyrood and has been asked to review literature on the Scottish third sector's work around devolved welfare. She is under a lot of pressure to turn her work around quickly, so is going to spend a couple of hours searching online. The MSP has also asked her to arrange a meeting with the relevant SCVO policy officer to discuss how they might be able to work together.
