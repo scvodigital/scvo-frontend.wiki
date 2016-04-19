@@ -36,7 +36,7 @@ Our most successful blogs echo the zeitgeist and chime with topics that capture 
 **Start with your conclusion** | We’ve been trained to save our big reveal for the end, but in a  
 blog this has to come first to hook your reader in 
  
-**Break up blocks of text **| Visual texture is great for web readers so think about pictures, pull quotes and lists 
+**Break up blocks of text** | Visual texture is great for web readers so think about pictures, pull quotes and lists 
  
 **Write in first person** | People respond to people. Many of us have been trained to write as a detached third person. In the world of blogging it’s ok to be yourself. 
  
