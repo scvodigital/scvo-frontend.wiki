@@ -50,17 +50,13 @@ The design language of the site should be based around the principles of flat de
 The default background colour of the site should be The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
 
 Primary - 
+Secondary - 
+Tertiary - 
 
 Background tints for highlighted content should be set to #f0f0f0
 
-
-SCVO sub-brands
+## SCVO sub-brands
 
 Ideally other brands within the SCVO brand family should align beneath the Open Sans font, selected cursive fonts and Google Material Palette language as specified above. In the interim period be
 
-Images
-
-
-Github - why are you doing this? First draft
-
-Using [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html).
+## Images
