@@ -12,7 +12,9 @@ Tech spec for grid in here >>>
 Each page on the website will carry a top colour bar, containing the SCVO logotype reversed to white and set top left, search bar in reverse white and set top right and basic top level navigation starting beneath the logo. The banner will be a single plain tint to allow for more extensive use of colour and design for each SCVO sub-brand.
 
 ### Footer
-A standardised footer will carry links to relevant information on the site, namely 'Contact Us', 'Useful Information', 'Our Activities' and 'Related'
+A standardised footer will carry links to relevant information on the site, namely 'Contact Us', 'Useful Information', 'Our Activities' and 'Related'.  
+
+The footer will carry the SCVO logo in reverse-to-white format set top right to align with the 'about us' text contained within the footer.
 
 This structure will adapt seamlessly to mobile, simply stacking navigation and content elements vertically.
 
