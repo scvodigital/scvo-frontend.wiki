@@ -23,7 +23,6 @@ Only two Google fonts will be permitted on the site in the first instance: Open 
 Open Sans 700 - Page headings (h1)
 Open Sans 600 - Sub headings (h2)
 Open Sans 400 - Body text (16px)
-
 Oleo Script 400 - Cursive headings for specifically agreed use i.e. Scottish Charity Awards
 
 NB: further research to be carried out into how and where cursive Google fonts can be creatively used across SCVO family of brands
