@@ -1,1 +1,66 @@
+**# Design style guide for platform-frontend.firebaseapp.com**
+
+Simplicity, clarity of communication and accessibility should be at the core of the visual language employed on the SCVO site. The site will only feature the colours, fonts, images and functional elements that are detailed in this guide. 
+
+## Website grid
+
+Tech spec for grid in here >>>
+
+## Basic page Structure
+
+### Banner
+Each page on the website will carry a top colour bar, containing the SCVO logotype reversed to white and set top left, search bar in reverse white and set top right and basic top level navigation starting beneath the logo. The banner will be a single plain tint to allow for more extensive use of colour and design for each SCVO sub-brand.
+
+### Footer
+A standardised footer will carry links to relevant information on the site, namely 'Contact Us', 'Useful Information', 'Our Activities' and 'Related'
+
+This structure will adapt seamlessly to mobile, simply stacking navigation and content elements vertically.
+
+## Typography
+
+Only two Google fonts will be permitted on the site in the first instance: Open Sans and Oleo Script. Applications of these as follows:
+
+Open Sans 700 - Page headings (h1)
+Open Sans 600 - Sub headings (h2)
+Open Sans 400 - Body text (16px)
+
+Oleo Script 400 - Cursive headings for specifically agreed use i.e. Scottish Charity Awards
+
+NB: further research to be carried out into how and where cursive Google fonts can be creatively used across SCVO family of brands
+
+## Type colour
+Headings and body text should be set to hex colour #333333, however allowance should be made for the possibility of using key category colours for larger headings or sub-headings to introduce contrast in longer reports or where more flexibility of design options is a necessity.
+
+No italicised text should be used in any context on the site.
+
+## Links
+
+### Body text: 
+these should appear in the header colour of that specific category and should preferably be in bold for legibility. They should not be underlined.
+
+Buttons
+Buttons should be used only for navigation away from the current page (especially pages featuring forms) or for actions such as 'book now', sign in', 'submit' or 'register'.
+
+Design Style
+
+The design language of the site should be based around the principles of flat design. Design elements such as drop shadows, gradients or textures should be avoided. Boxes of content should be tinted or outlined but not feature any of the aforementioned stylings. Flat design enables seamless and accessible integration of elements across viewing platforms and is particularly useful for stacking elements responsively between desktop and mobile UI.
+
+Colour 
+
+The default background colour of the site should be The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
+
+Primary - 
+
+Background tints for highlighted content should be set to #f0f0f0
+
+
+SCVO sub-brands
+
+Ideally other brands within the SCVO brand family should align beneath the Open Sans font, selected cursive fonts and Google Material Palette language as specified above. In the interim period be
+
+Images
+
+
+Github - why are you doing this? First draft
+
 Using [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html).
