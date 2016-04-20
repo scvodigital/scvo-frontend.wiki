@@ -38,14 +38,14 @@ No italicised text should be used in any context on the site.
 ### Body text: 
 these should appear in the header colour of that specific category and should preferably be in bold for legibility. They should not be underlined.
 
-Buttons
+### Buttons
 Buttons should be used only for navigation away from the current page (especially pages featuring forms) or for actions such as 'book now', sign in', 'submit' or 'register'.
 
-Design Style
+## Design Style
 
 The design language of the site should be based around the principles of flat design. Design elements such as drop shadows, gradients or textures should be avoided. Boxes of content should be tinted or outlined but not feature any of the aforementioned stylings. Flat design enables seamless and accessible integration of elements across viewing platforms and is particularly useful for stacking elements responsively between desktop and mobile UI.
 
-Colour 
+### Colour 
 
 The default background colour of the site should be The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
 
