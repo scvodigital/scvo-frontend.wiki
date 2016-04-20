@@ -25,7 +25,7 @@ Only two Google fonts will be permitted on the site in the first instance: Open 
 **Open Sans 400 - Body text (16px)**  
 **Oleo Script 400 - Cursive headings for specifically agreed use i.e. Scottish Charity Awards**  
 
-NB: further research to be carried out into how and where cursive Google fonts can be creatively used across SCVO family of brands
+NB: further research to be carried out into how and where cursive Google fonts can be used creatively across SCVO family of brands
 
 ## Type colour
 Headings and body text should be set to hex colour #333333, however allowance should be made for the possibility of using key category colours for larger headings or sub-headings to introduce contrast in longer reports or where more flexibility of design options is a necessity.
