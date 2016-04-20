@@ -20,10 +20,10 @@ This structure will adapt seamlessly to mobile, simply stacking navigation and c
 
 Only two Google fonts will be permitted on the site in the first instance: Open Sans and Oleo Script. Applications of these as follows:
 
-Open Sans 700 - Page headings (h1)
-Open Sans 600 - Sub headings (h2)
-Open Sans 400 - Body text (16px)
-Oleo Script 400 - Cursive headings for specifically agreed use i.e. Scottish Charity Awards
+Open Sans 700 - Page headings (h1)  
+Open Sans 600 - Sub headings (h2)  
+Open Sans 400 - Body text (16px)  
+Oleo Script 400 - Cursive headings for specifically agreed use i.e. Scottish Charity Awards  
 
 NB: further research to be carried out into how and where cursive Google fonts can be creatively used across SCVO family of brands
 
@@ -48,9 +48,9 @@ The design language of the site should be based around the principles of flat de
 
 The default background colour of the site should be The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
 
-Primary - 
-Secondary - 
-Tertiary - 
+Primary -  
+Secondary -  
+Tertiary -  
 
 Background tints for highlighted content should be set to #f0f0f0
 
