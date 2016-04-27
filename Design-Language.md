@@ -1,4 +1,4 @@
-#**Design style guide for platform-frontend.firebaseapp.com**    
+#**Design style guide for alpha.scvo.org.uk**    
 
 Simplicity, clarity of communication and accessibility should be at the core of the visual language employed on the SCVO site. The site will only feature the colours, fonts, images and functional elements that are detailed in this guide. 
 
