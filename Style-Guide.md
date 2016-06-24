@@ -53,4 +53,9 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 ##Links
 * Never write 'click here'. Instead add link to phrase eg A new report by our policy team (with link added to 'new report')
 * Never drop a full URL into text; always link to a phrase.  
+
+##URLS
+# Must be key words that describe the content of the post - no conjunctions should be used. For example: /great-day-for-third-sector rather than /It's-a-great-day-for-the-third-sector
+# They should feature as few words as possible. Ideally, no more than four.
+
  
