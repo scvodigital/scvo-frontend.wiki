@@ -72,6 +72,10 @@ Imagery for the website can take a number of forms:
 **Static illustrations**    
 **Animations**  
 **Charts and graphs**  
-**Infographics**      
+**Infographics**  
+
+The visual integrity of the site depends largely on site users' appropriate selection of imagery. Careful consideration should be given to this to avoid using image content that is either inappropriate, illegal (e.g. downloaded from the web without gaining prior copyright consent), misleading, unrepresentative or visually inconsistent. 
+
+The SCVO communications team plays a key role in ensuring high quality appropriate imagery is used across the site and will advise removal of content whenever it is deemed to breach the guidance issued here. 
 
 More >>>
