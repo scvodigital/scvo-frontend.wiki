@@ -72,6 +72,6 @@ Imagery for the website can take a number of forms:
 **Static illustrations**    
 **Animations**
 **Charts and graphs**    
-**Infographics**    
+**Infographics**      
 
 More >>>
