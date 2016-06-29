@@ -70,8 +70,8 @@ Imagery for the website can take a number of forms:
 
 **Photographic content**    
 **Static illustrations**    
-**Animations**
-**Charts and graphs**    
+**Animations**  
+**Charts and graphs**  
 **Infographics**      
 
 More >>>
