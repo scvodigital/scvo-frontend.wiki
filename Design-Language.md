@@ -66,6 +66,7 @@ Ideally other brands within the SCVO brand family should align beneath the Open 
 
 ## Images  
 Imagery for the website can take a number of forms:
+
 **Photographic content**
 **Static illustrations**
 **Animations**
