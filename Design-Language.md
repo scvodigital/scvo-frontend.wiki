@@ -30,14 +30,18 @@ Only two Google fonts will be permitted on the site in the first instance: Open 
 NB: further research to be carried out into how and where cursive Google fonts can be used creatively across SCVO family of brands
 
 ## Type colour
-Headings and body text should be set to hex colour #333333, however allowance should be made for the possibility of using key category colours for larger headings or sub-headings to introduce contrast in longer reports or where more flexibility of design options is a necessity.
+Headings and body text should be set to hex colour #212121, however allowance should be made for the possibility of using key category colours for larger headings or sub-headings to introduce contrast in longer reports or where more flexibility of design options is a necessity. All colours should contrast against white in an accessible way and should be taken from either the 800 or 900 options of any given Google Material Palette colour.
 
 No italicised text should be used in any context on the site.
 
-## Links
+## Text alignment
+All body text should be left aligned to aid accessibility and easy reading. A maximum of three short lines of centre-aligned text can be used underneath link icons when placed 3-across a page.   
+
+## Text hyperlinks
+All hyperlinked text should appear in the colour which relates to the specific category of the website they appear in. It should be as easily identifiable as a link as possible - if it is not clear it's a link, it should be bold-formatted as well as appropriately coloured. Text links should not be underlined.
 
 ### Body text: 
-these should appear in the header colour of that specific category and should preferably be in bold for legibility. They should not be underlined.
+Body text should display at #212121 (Primary Text or Grey 900 on the Google Material Palette)
 
 ### Buttons
 Buttons should be used only for navigation away from the current page (especially pages featuring forms) or for actions such as 'book now', sign in', 'submit' or 'register'.
