@@ -72,10 +72,18 @@ Imagery for the website can take a number of forms:
 
 **Photographic content**  
 Where possible, photos of real people engaged in real activities should be used. Failing this, carefully selected stock imagery or images downloaded from the web under the creative commons (CC) licence can be used, although licence restrictions should be checked at all times in cases where CC may be preferred.  
+
 The photos should be of good quality in terms of sharpness and colour and should display well at full size and the appropriate resolution on the site. Typically, images should be 72dpi or above but no higher than 96dpi, the exception being for images which are specifically being provided as high resolution options for download.  
 
+The colours within photos must also be considered - if a colour or colours within a chosen photo jars with the category scheme or other elements on the page, an alternative image should be sought which contains more appropriate colour(s).
 
-**Static illustrations**    
+
+**Static illustrations**  
+Illustrations can be lively and engaging on any website. However, the wrong illustrations can be extremely detrimental to the site, particularly free clipart or jokey cartoons. All illustrated content should be considered by the SCVO comms team before it appears on the SCVO website.  
+
+For certain SCVO projects, illustration may play a central role in the identity of that project e.g. Building Healthier and Happier Communities or the SCVO Payroll Service. If a project leader decides they would like illustration to feature in the publicity for their project, they should indicate this to the SCVO comms team so help and guidance can be offered in sourcing or producing illustrations which fit with the site.  
+
+
 **Animations**  
 **Charts and graphs**  
 **Infographics**  
