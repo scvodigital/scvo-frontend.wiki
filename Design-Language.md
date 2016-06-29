@@ -52,11 +52,11 @@ The design language of the site should be based around the principles of flat de
 
 ### Colour 
 
-The default background colour of the site should be The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
+The core Google Material Colour Palette forms the basis of the site's colour scheme. Colours should be applied at different levels:
 
-**Primary -**    
-**Secondary -**    
-**Tertiary -**    
+**Primary - the main category colour**    
+**Secondary - a consistent complimentary colour**    
+**Tertiary - a third complimentary colour**    
 
 Background tints for highlighted content should be set to #f0f0f0
 
@@ -66,3 +66,8 @@ Ideally other brands within the SCVO brand family should align beneath the Open 
 
 ## Images  
 Imagery for the website can take a number of forms:
+**Photographic content**
+**Static illustrations**
+**Animations**
+**Charts and graphs**
+**Infographics**
