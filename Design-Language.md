@@ -66,16 +66,19 @@ Ideally other brands within the SCVO brand family should align beneath the Open 
 
 ## Images 
  
+The framework of the website allows for images to be used in a variety of contexts. Great imagery and use of strong visual elements can greatly bring life to the site, boosting its appeal and stimulating engagement. 
+
 Imagery for the website can take a number of forms:
 
-**Photographic content**    
+**Photographic content**
+Where possible, photos of real people engaged in real activities should be used. Failing this, carefully selected stock imagery or images downloaded from the web under the creative commons (CC) licence can be used, although licence restrictions should be checked at all times in cases where CC may be preferred. The photos should be of good quality in terms of sharpness and colour and should display well at full size and the appropriate resolution on the site. Typically, images should be 72dpi or above but no higher than 96dpi, the exception being for images which are specifically being provided as high resolution options for download. 
+
 **Static illustrations**    
 **Animations**  
 **Charts and graphs**  
 **Infographics**  
 
-The visual integrity of the site depends largely on site users' appropriate selection of imagery. Careful consideration should be given to this to avoid using image content that is either inappropriate, illegal (e.g. downloaded from the web without gaining prior copyright consent), misleading, unrepresentative or visually inconsistent. 
+The visual integrity of the site depends largely on site users' appropriate selection of imagery. Careful consideration should be given to this to avoid using image content that is either inappropriate, illegal (e.g. downloaded from the web without gaining prior copyright consent), misleading, unrepresentative, unhelpful, confused or visually inconsistent. 
 
 The SCVO communications team plays a key role in ensuring high quality appropriate imagery is used across the site and will advise removal of content whenever it is deemed to breach the guidance issued here. 
 
-More >>>
