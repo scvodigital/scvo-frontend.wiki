@@ -79,12 +79,16 @@ The colours within photos must also be considered - if a colour or colours withi
 
 
 **Static illustrations**  
-Illustrations can be lively and engaging on any website. However, the wrong illustrations can be extremely detrimental to the site, particularly free clipart or jokey cartoons. All illustrated content should be considered by the SCVO comms team before it appears on the SCVO website.  
+Illustrations can be lively and engaging on any website. However, the wrong illustrations can be detrimental to the site, particularly free clipart or 'humourous' cartoons. All illustrated content should be considered by the SCVO comms team before it appears on the SCVO website.  
 
 For certain SCVO projects, illustration may play a central role in the identity of that project e.g. Building Healthier and Happier Communities or the SCVO Payroll Service. If a project leader decides they would like illustration to feature in the publicity for their project, they should indicate this to the SCVO comms team so help and guidance can be offered in sourcing or producing illustrations which fit with the site.  
 
+**Video**  
+Quality video content can be used to enhance content and boost engagement. Linking to relevant video content produced by individuals or organisations external to SCVO is an option so long as the content is rendered at the correct size for the SCVO site and it is clearly labelled as not being SCVO output.
 
 **Animations**  
+Animations 
+
 **Charts and graphs**  
 **Infographics**  
 
