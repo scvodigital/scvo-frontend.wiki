@@ -62,7 +62,7 @@ Background tints for highlighted content should be set to #f0f0f0
 
 ## SCVO sub-brands
 
-Ideally other brands within the SCVO brand family should align beneath the Open Sans font,selected cursive fonts, flat design style and Google Material Palette language as specified above.
+Ideally other brands within the SCVO brand family should align beneath the Open Sans font, selected cursive fonts, flat design style and Google Material Palette language as specified above.
 
 ## Images and dynamic visual content 
  
