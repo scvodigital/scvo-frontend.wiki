@@ -84,7 +84,7 @@ Illustrations can be lively and engaging on any website. However, the wrong illu
 For certain SCVO projects, illustration may play a central role in the identity of that project e.g. Building Healthier and Happier Communities or the SCVO Payroll Service. If a project leader decides they would like illustration to feature in the publicity for their project, they should indicate this to the SCVO comms team so help and guidance can be offered in sourcing or producing illustrations which fit with the site.  
 
 **Video**  
-Quality video content can be used to enhance content and boost engagement. Linking to relevant video content produced by individuals or organisations external to SCVO is an option so long as the content is rendered at the correct size for the SCVO site and it is clearly labelled as not being SCVO output.  
+Quality video content can be used to enhance content and boost engagement. Linking to relevant video content produced by individuals or organisations external to SCVO is an option so long as the content is rendered at the correct size for the SCVO site and appropriately credited / clearly labelled as not being SCVO output.  
 Projects within SCVO may wish to produce their own videos depending on the purpose. 
 
 **Animations**  
