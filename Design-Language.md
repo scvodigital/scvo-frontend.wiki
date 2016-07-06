@@ -64,7 +64,7 @@ Background tints for highlighted content should be set to #f0f0f0
 
 Ideally other brands within the SCVO brand family should align beneath the Open Sans font,selected cursive fonts, flat design style and Google Material Palette language as specified above.
 
-## Images 
+## Images and dynamic visual content 
  
 The framework of the website allows for images to be used in a variety of contexts. Great imagery and use of strong visual elements can greatly bring life to the site, boosting its appeal and stimulating engagement. 
 
