@@ -75,23 +75,26 @@ Where possible, photos of real people engaged in real activities should be used.
 
 The photos should be of good quality in terms of sharpness and colour and should display well at full size and the appropriate resolution on the site. Typically, images should be 72dpi or above but no higher than 96dpi, the exception being for images which are specifically being provided as high resolution options for download.  
 
-The colours within photos must also be considered - if a colour or colours within a chosen photo jars with the category scheme or other elements on the page, an alternative image should be sought which contains more appropriate colour(s).
+The colours within photos must also be considered - if a colour or colours within a chosen photo jars with the category scheme or other elements on the page, an alternative image should be sought which contains more appropriate colour(s).  
 
+The visual integrity of the site depends largely on site users' appropriate selection of imagery. Careful consideration should be given to this to avoid using image content that is either inappropriate, illegal (e.g. downloaded from the web without gaining prior copyright consent), misleading, unrepresentative, unhelpful, confused or visually inconsistent.  
+
+The SCVO communications team plays a key role in ensuring high quality appropriate imagery is used across the site and will advise removal of content whenever it is deemed to breach the guidance issued here. 
 
 **Static illustrations and animations**  
-Illustrations and animations can be lively and engaging on any website. However, the wrong content can be detrimental to the site, particularly free clipart, animated gifs or 'humourous' cartoons. All illustrated/animated content should be considered by the SCVO comms team before it appears on the SCVO website.  
+Illustrations and animations can be lively and engaging on any website. However, the wrong content can be detrimental to the site, particularly unprofessional-looking free clipart, animated gifs or 'humourous' cartoons. All illustrated/animated content should be considered by the SCVO comms team before it appears on the SCVO website.  
 
-For certain SCVO projects, illustration or animation may play a central role in the identity of that project e.g. Building Healthier and Happier Communities, the SCVO Payroll Service or Funding Scotland. If a project leader decides they would like illustration or animation to feature in the publicity for their project, they should indicate this to the SCVO comms team so help and guidance can be offered in sourcing or producing illustrations which fit with the site.  
+For certain SCVO projects, illustration or animation may play a central role in the identity of that project e.g. Building Healthier and Happier Communities, the SCVO Payroll Service or Funding Scotland. If a director or project leader decides they would like illustration or animation to feature in the publicity for their project, they should indicate this to the SCVO comms team so help and guidance can be offered in sourcing or producing illustrations and/or animations which fit with the site.  
 
 **Video**  
 Quality video content can be used to enhance content and boost engagement. Linking to relevant video content produced by individuals or organisations external to SCVO is an option so long as the content is rendered at the correct size for the SCVO site and appropriately credited / clearly labelled as not being SCVO output.  
 
 Projects within SCVO may wish to produce their own videos depending on the purpose. In such a case, the SCVO comms team should have input to ensure brand guidelines are adhered to in the production.
 
-**Charts and graphs**  
-**Infographics**  
+**Charts, graphs and infographics**  
+
+Reports containing statistical data can be enhanced by use of visually appealing and engaging charts, graphs and infographics. All charts, graphs and infographics should use the Google material colour palette and Open Sans font family. The SCVO comms team can help with the production of these to ensure visual consistency with all other SCVO outputs.   
 
 The visual integrity of the site depends largely on site users' appropriate selection of imagery. Careful consideration should be given to this to avoid using image content that is either inappropriate, illegal (e.g. downloaded from the web without gaining prior copyright consent), misleading, unrepresentative, unhelpful, confused or visually inconsistent. 
 
-The SCVO communications team plays a key role in ensuring high quality appropriate imagery is used across the site and will advise removal of content whenever it is deemed to breach the guidance issued here. 
-
+The SCVO communications team plays a key role in ensuring high quality appropriate imagery is used across the site and will advise removal of content whenever it is deemed to breach the guidance issued here.
