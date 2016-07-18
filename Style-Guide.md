@@ -48,7 +48,7 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 * Subheadings 140 characters or less.
 * Aim for word count of 500
 * Maximum word count of 700.
-* See SCVO blog guidelines for more information.
+* See [SCVO blogging guidelines](https://github.com/scvodigital/platform-frontend/wiki/Blogging-Guidelines) for more information.
 
 ##Links
 * Never write 'click here'. Instead add link to phrase eg A new report by our policy team (with link added to 'new report')
