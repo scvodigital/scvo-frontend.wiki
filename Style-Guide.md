@@ -14,7 +14,7 @@ All heading text is capitalised in sentence case, eg 'Third sector is stronger t
 * Break up blocks of text - reading online is not the same as from a report. Even if the text is from a report, break it up when transferring to the website.
 
 ## Lists 
-* Bullet and number lists are not punctuated or capitalised unless a list item begins with a proper noun.
+* Bullet and number lists are not punctuated or capitalised unless a list item begins with a proper noun (e.g the name of a person or place).
 
 ## Numbers
 * Spell out from one to nine; numerals from 10 to 999,999. Thereafter use m, bn for sums of money and quantities; but million or billion for people, eg 1 million people. 
