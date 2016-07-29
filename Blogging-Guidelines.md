@@ -73,3 +73,9 @@ Never
 * Capitalise words unless absolutely necessary 
 * Underline or make things bold
 * Use a foreign phrase, a technical word, or a jargon word if you can think of an everyday English equivalent
+
+## Useful resources
+ 
+* The [Hemingway App](http://www.hemingwayapp.com/) highlights long, complex sentences and common errors to help make your writing bold and clear.
+* A [useful article from Medium](https://medium.freecodecamp.com/how-to-write-medium-stories-people-will-actually-read-92e58a27c8d8?mc_cid=735698babc&mc_eid=11457486d6#.xipuxz5wi) on how to write clearly for the web.
+* The [Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a) can help you work out lots of grammatical issues, like when to imply or infer, and the difference between drink, drank and drunk. 'She drank the drink and it made her drunk.'
