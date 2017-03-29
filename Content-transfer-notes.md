@@ -34,4 +34,6 @@ This section of the old/current site will not be transferrable in the same form 
 
 Proposal: focus the 'offer' into 3-5 clear messages, rather than specific offers, to make the management of this section easier. 
 
- 
+## Events
+
+Salesforce integration required. 
