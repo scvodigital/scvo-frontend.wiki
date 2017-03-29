@@ -14,7 +14,9 @@ Proposal: focus on top 50 according to Google analytics, then work on the rest a
 
 ## Media library
 
-There are 1900+ media items in the old/existing site. They include graphs, tables and photographs. 
+There are 1900+ media items in the old/existing site. They include graphs, graphic, tables and photographs. 
+
+We need a solution to deal with the relatively vast amount of graphic content on the exisiting site. The preffered option is to do away with as much of this as possible. 
 
 Proposal: many of these items are blog author photos. We will not have these photos with the new site, so they can go.
 
