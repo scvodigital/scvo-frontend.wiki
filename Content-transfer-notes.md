@@ -37,3 +37,9 @@ Proposal: focus the 'offer' into 3-5 clear messages, rather than specific offers
 ## Events
 
 Salesforce integration required. 
+
+## Credit Union
+
+There are a few issues here that require attention, including the creation of new posts for existing content and the creation of a new loan calculator. 
+
+NOTE - there are discussions ongoing about a new seperate website for the credit union which may superseed the need for representation on the new site. 
