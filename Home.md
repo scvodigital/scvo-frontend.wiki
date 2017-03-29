@@ -9,6 +9,7 @@
 * [Content Types](https://github.com/scvodigital/platform/wiki/Content-Types)
 * [Content Taxonomies](https://github.com/scvodigital/platform/wiki/Content-Taxonomies)
 * [Salesforce](https://github.com/scvodigital/platform/wiki/Salesforce)
+* [Content transfer notes](https://github.com/scvodigital/scvo-frontend/wiki/Content-transfer-notes)
 
 ## Guidance
 * [Content Guide](https://github.com/scvodigital/platform/wiki/Content-Guide)
