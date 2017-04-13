@@ -5,7 +5,7 @@ These notes were taken by Jordan Ogg, Comms Officer, during the content transfer
 ## Long-form posts
 There are approx 143 of these in the old/exisiting site. They will need to be transferred to the new site. They will require additional formatting as many contain graphs and tables with assocaited alt-tag info.
 
-Proposal: three year cut off date. Let older content die.
+Proposal: one year cut off date. Let older content die.
 
 ## Blog posts
 As above, there are 584 of these posts that will require attention.
