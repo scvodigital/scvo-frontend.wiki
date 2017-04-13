@@ -14,11 +14,11 @@ Proposal: focus on top 50 according to Google analytics, then work on the rest a
 
 ## Media library
 
-There are 1900+ media items in the old/existing site. They include graphs, graphic, tables and photographs. 
+There are 1900+ media items in the old/existing site. They include adverts, graphs, graphic, tables and photographs. We need a solution to deal with this relatively vast amount of graphic content on the exisiting site. The preffered option is to do away with as much of this as possible. 
 
-We need a solution to deal with the relatively vast amount of graphic content on the exisiting site. The preffered option is to do away with as much of this as possible. 
+Proposal: many of these items would not be missed if they disappeared. Suggest that they are not copied over.
 
-Proposal: many of these items are blog author photos. We will not have these photos with the new site, so they can go.
+We will not have blog photos on new site, so they can certainly go.
 
 ## File management 
 
@@ -27,6 +27,8 @@ We need to establish a file management system for the new site.
 ## Links
 
 The new structure will make some existing links not work e.g. where a URL links to a media asset in the old site. This will need to be sorted.
+
+In copying content from the setting up a charity section I have left many links out. They were jumping all over the place and made for a poor user experience.
 
 ## Services and Deals
 
