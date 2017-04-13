@@ -50,4 +50,4 @@ NOTE - there are discussions ongoing about a seperate website for the credit uni
 
 There's a general feeling from senior members of the policy team that its work should be prominent on the site. The analytics suggest otherwise. 
 
-I would recommend that content becomes the main focus, over long pieces of text about who does what and why they do it. 
+I would recommend that content becomes the main focus, over long pieces of text about who does what, why they do it etc. 
