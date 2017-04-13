@@ -26,7 +26,7 @@ We need to establish a file management system for the new site.
 
 ## Links
 
-The new structure will make some existing links not work e.g. where a URL links to a media asset in the old site. This will need to be sorted.
+The new structure will make some existing links not work e.g. where a URL links to a media asset in the old site. This will need to be sorted. Where possible I have copied over such links and marked them in **bold**.
 
 In copying content from the setting up a charity section I have left many links out. They were jumping all over the place and made for a poor user experience.
 
@@ -45,3 +45,9 @@ Salesforce integration required.
 There are a few issues here that require attention, including the creation of new posts for existing content and the creation of a new loan calculator. 
 
 NOTE - there are discussions ongoing about a seperate website for the credit union which may superseed the need for representation on the new SCVO site. 
+
+## Policy
+
+There's a general feeling from senior members of the policy team that its work should be prominent on the site. The analytics suggest otherwise. 
+
+I would recommend that content becomes the main focus, over long pieces of text about who does what and why they do it. 
