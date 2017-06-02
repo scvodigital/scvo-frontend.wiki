@@ -14,5 +14,5 @@
 ## Guidance
 * [Content Guide](https://github.com/scvodigital/platform/wiki/Content-Guide)
 * [Style Guide](https://github.com/scvodigital/platform/wiki/Style-Guide)
-* [Blogging Guidelines] (https://github.com/scvodigital/platform-frontend/wiki/Blogging-Guidelines)
+* [Blogging Guidelines](https://github.com/scvodigital/platform-frontend/wiki/Blogging-Guidelines)
 * [Design Language](https://github.com/scvodigital/platform/wiki/Design-Language)
