@@ -1,23 +1,19 @@
 ## Background 
  
 ### Why do we need a new website? 
- 
 * The current site is dated and limited in what it can do.
 * It is unresponsive and hampered by accessibility issues.
 * It has no clear focus.
   
 ### What problems are we having with the current website? 
- 
 We have too many websites representing different parts of the organisation. These need to be reworked, brought together and/or retired. Parts of the current site are failing, such as PDF downloads on longform posts.
 
 ### How important is our website to our overall marketing and communications strategy? 
- 
 * Very important. Social and digital media are core parts of our asset mix.  
 * Many of our stakeholders interact with the various arms of SCVO work through its websites. 
 * We encourage digital first. So we need to set a good example. 
  
 ### What do we need the new website to do? 
- 
 * Demonstrate and effectively engage stakeholders with the range of services and opportunities we provide. 
 * Let us target our work more effectively and gain a better understanding of what our stakeholders want from us.  
 * Be adaptable to emerging technological and strategic developments. 
@@ -94,7 +90,6 @@ Doers and Job Smarts are the main visitors to the current site.
 Newbies and Political animals are less prevalent but are key audiences for us. 
   
 ## SCVO's mission and key objectives 
- 
 SCVO connects, supports and represents the third sector in Scotland. 
 
 Our stakeholders include charities, voluntary organisations and social enterprises; and by extension sections of the public such as job seekers via the Community Jobs Scotland programme.  
@@ -104,14 +99,12 @@ SCVO's vision is of a fair and just society in Scotland, where the role, contrib
 SCVO's mission is to support people to take voluntary action to help themselves and others, and to bring about social change.  
  
 SCVO's Strategic priorities:
-
 * We support voluntary organisations to achieve their work 
 * We promote and support the shared interests of the third sector 
 * We connect people with ways to get involved with their communities 
 * As an organisation we will continually learn, develop and enhance our own effectiveness 
  
 ## Our key objectives in the context of the website redevelopment include
- 
 * Getting young people and people in vulnerable groups into jobs with charities via the Community Jobs Scotland Scheme. 
 * Rolling out Good HQ as a trust and engagement platform for the sector.  
 * Running big showcase events for the third sector, including the Gathering and the Scottish Charity Awards. 
@@ -122,7 +115,6 @@ SCVO's Strategic priorities:
 * Let people become members. 
  
 ## Goals 
- 
 * Represent all of SCVO's platforms in one place, under a coherent style.  
 * Make it easy for people to engage with us. 
 * Make it easier for us to promote key service areas, such as CJS. 
@@ -131,7 +123,6 @@ SCVO's Strategic priorities:
 * Provide opportunities for feedback – e.g. open up comments on blogs. 
  
 ## KPIs 
- 
 * Increased membership 
 * Increase in number of CJS job opportunities 
 * Increase in number of CJS job applications 
@@ -142,19 +133,16 @@ SCVO's Strategic priorities:
 (need to set some figures against these) 
  
 ## Target Audiences 
- 
 * Third sector staff and volunteers – in search of info, support and events 
 * Policy makers – in search of information, wanting to engage 
 * Job seekers – to apply for jobs.  
 * We need to consider which, if any, of these are more important for us to reach.
  
 ## Marketing 
- 
 * The website is a core element in our marketing profile.
 * SCVO website is well represented in current SEO but opportunities for improvement should be looked at. 
  
 ## Content 
- 
 Broadly speaking, the SCVO website needs to show info on: 
  
 * Events 
@@ -169,14 +157,13 @@ We will have to decide who will be responsible for the creation and curation of 
 We need to consider how we represent the other sites, such as Good HQ, Goodmoves etc. 
  
 ## Creative style guidance 
- 
+
 SCVO does not have clear brand guidelines. We have an opportunity to correct this by using the new site to establish a coherent identity for the organisation. But the look and feel of other core sites, such as Good HQ and Goodmoves needs to be factored in. Should we, for example, roll out a single set of fonts and colours across all the sites?  
  
 ## Project team 
-
-* Director (David) 
-* Web manager (Calum) 
-* Web developer (Matt) 
-* Head of comms (Ann) 
-* Digital and social media (Jordan) 
+* Director (David)
+* Web manager (Calum)
+* Web developer (Matt)
+* Head of Comms (Ann)
+* Digital and social media (Sian)
 * Design (John)
