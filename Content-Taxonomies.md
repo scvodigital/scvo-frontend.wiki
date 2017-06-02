@@ -1,5 +1,7 @@
 ## Taxonomies
 
+See also [https://github.com/scvodigital/taxonomies](https://github.com/scvodigital/taxonomies)
+
 ### Categories (Posts)
 
 * Policy
