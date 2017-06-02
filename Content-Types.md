@@ -16,7 +16,9 @@
     * Privacy (non-public - private posts with password protection?)
     * Commenting via Disqus on/off (optional)
     * Thumbnail image (optional)
-* Enquiry Form (_To cover Payroll, Credit Union, Info Service and Office Space_)
+
+### SurveyGizmo
+* Enquiry Form (_To cover Payroll, Credit Union, Info Service and Office Space, etc._)
     * Title
     * Description
     * Form fields (custom)
