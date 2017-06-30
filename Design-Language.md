@@ -57,10 +57,15 @@ The core Google Material Colour Palette forms the basis of the site's colour sch
 Primary palette for top level navigation headings:
 
 **Primary SCVO colour: Cyan 800 / #00838f**
+
 **Running a charity: Purple 400 / #ab47bc**
+
 **Jobs: Green 800 / #2e7d32**
+
 **Services: Blue 700 / #1976d2**
+
 **Projects & campaigns: Pink 700 / #c2185b**
+
 **Policy & research: Deep Orange A700 / #dd2c00**  
 
 Background tints for highlighted content should be set to #f0f0f0
