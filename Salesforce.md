@@ -2,7 +2,6 @@ Writing to:
 
 * Membership - application
 * Payroll Service - enquiry
-* Credit Union - enquiry - to be phased out when new system goes live
 * Info Service - enquiry
 * Office Space - enquiry
 * Events - booking enquiry
@@ -10,5 +9,7 @@ Writing to:
 
 Reading from: 
 
-* Events
-* Staff list
+* Users
+* SCVO Events
+* SCVO Funded Projects
+* SCVO Library
