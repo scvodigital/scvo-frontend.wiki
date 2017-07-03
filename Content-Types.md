@@ -43,3 +43,25 @@
     * Department
     * Office
     * Photo
+* Charter funded project
+    * Project name
+    * Organisation name
+    * Organisation description
+    * Start/end date
+    * Amount awarded
+    * Tags
+    * Social media
+    * Project description
+    * Project milestones - 1 to 4
+    * Outputs and outcomes (updates in project returns)
+* Library
+    * Type (Evidence library)
+    * Title
+    * Year of publication
+    * Author
+    * Posted date
+    * Abstract
+    * Web link
+    * Web link title
+    * Classification
+    * Attached files
