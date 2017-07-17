@@ -17,7 +17,7 @@ Prototype top-level navigation:
 
 ### Full Navigation Structure
 
-*   [Your charity](http://www.scvo.org.uk/running-your-organisation/ and http://www.scvo.org.uk/setting-up-a-charity/ )
+*   Your charity(http://www.scvo.org.uk/running-your-organisation/ and http://www.scvo.org.uk/setting-up-a-charity/ )
     *   [Good governance](http://www.scvo.org.uk/running-your-organisation/good-governance/)
         *   [Good governance – roles and responsibilities](http://www.scvo.org.uk/running-your-organisation/good-governance/governance-roles-and-responsibilities/)
         *   [Good governance – recruitment and induction](http://www.scvo.org.uk/running-your-organisation/good-governance/governance-recruitment-and-induction/)
