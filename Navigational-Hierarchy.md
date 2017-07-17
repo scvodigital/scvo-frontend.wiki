@@ -10,7 +10,7 @@ Current website top-level navigation:
 Prototype top-level navigation:
 
 * Your charity
-* Jobs & training
+* Jobs, training & events
 * Services
 * Projects & campaigns 
 * Policy & resources
@@ -52,6 +52,7 @@ Prototype top-level navigation:
             *   [Scottish Joint Council pay scales](http://www.scvo.org.uk/running-your-organisation/managing-staff-volunteers/staff/scottish-joint-council-pay-scales/)
             *   [Auto-enrolment](http://www.scvo.org.uk/running-your-organisation/managing-staff-volunteers/staff/auto-enrolment/)
         *   [Volunteers](http://www.scvo.org.uk/running-your-organisation/managing-staff-volunteers/volunteers/)
+    * [Membership](http://www.scvo.org.uk/join-us/)
     *   [Funding](http://www.scvo.org.uk/running-your-organisation/funding/)
         *   [Finding funding step by step](http://www.scvo.org.uk/running-your-organisation/funding/finding-funding-mini-home/)
             *   [Finding funding – get ready](http://www.scvo.org.uk/finding-funding-get-ready/)
