@@ -9,7 +9,7 @@ Current website top-level navigation:
 
 Prototype top-level navigation:
 
-* Your charity
+* Your organisation
 * Jobs, training & events
 * Services
 * Projects & campaigns 
@@ -17,7 +17,7 @@ Prototype top-level navigation:
 
 ### Full Navigation Structure
 
-*   Your charity
+*   Your organisation
     * [Running your organisation](http://www.scvo.org.uk/running-your-organisation/)
     *   [Good governance](http://www.scvo.org.uk/running-your-organisation/good-governance/)
         *   [Good governance – roles and responsibilities](http://www.scvo.org.uk/running-your-organisation/good-governance/governance-roles-and-responsibilities/)
