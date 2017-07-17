@@ -176,7 +176,8 @@ Prototype top-level navigation:
         *   [Goodmoves](http://www.scvo.org.uk/jobs-employability/vacancies/goodmoves/)
         *   [Equality Internship Programme](http://www.scvo.org.uk/jobs-employability/vacancies/equality-internship-programme/)
     * [Training](http://www.scvo.org.uk/events/)
-*Policy & Resources
+
+* Policy & Resources
     * [Europe and the Third Sector](http://www.scvo.org.uk/news-campaigns-policy/europe-and-the-third-sector/)
     * [Interactive Evidence Library](http://scvoevidencelibrary.org.uk/Home/Home.aspx)
     * [Sector stats](http://www.scvo.org.uk/news-campaigns-policy/)
