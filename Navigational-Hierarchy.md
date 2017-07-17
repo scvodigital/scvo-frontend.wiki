@@ -120,7 +120,7 @@ Prototype top-level navigation:
             *   [Welfare reform training](http://www.scvo.org.uk/news-campaigns-policy/campaigns/welfare-reform/welfare-reform-training/)
         * [The Right Approach](http://www.scvo.org.uk/right-approach/)
         *    [Digital participation](http://digital.scvo.org.uk/)
-*   [Jobs, Training & Events](http://www.scvo.org.uk/jobs-employability/)
+*   Jobs, Training & Events
     *   [Community Jobs Scotland](http://www.scvo.org.uk/jobs-employability/cjs/)
         *   [About Community Jobs Scotland](http://www.scvo.org.uk/jobs-employability/cjs/about-cjs/)
             *   [16-19 year olds](http://www.scvo.org.uk/jobs-employability/cjs/about-cjs/16-19-year-olds/)
