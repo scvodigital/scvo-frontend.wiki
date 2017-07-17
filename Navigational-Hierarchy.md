@@ -81,7 +81,7 @@ Prototype top-level navigation:
         *   [Members’ guide](/long-form-posts/credit-union-members-guide/)
         *   [Loan calculator](http://www.scvo.org.uk/running-your-organisation/credit-union/credit-union-loan-repayment-calculator/)
         *   [FAQs](/long-form-posts/credit-union-faqs/)
-   * [Setting up a charity](http://www.scvo.org.uk/setting-up-a-charity/)
+    * [Setting up a charity](http://www.scvo.org.uk/setting-up-a-charity/)
         *   [Get started](http://www.scvo.org.uk/setting-up-a-charity/get-started/)
         *   [Make a plan](http://www.scvo.org.uk/setting-up-a-charity/make-a-plan/)
         *   [Decide on membership](http://www.scvo.org.uk/setting-up-a-charity/decide-on-membership/)
