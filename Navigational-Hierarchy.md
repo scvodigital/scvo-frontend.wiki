@@ -9,16 +9,15 @@ Current website top-level navigation:
 
 Prototype top-level navigation:
 
-* Running a charity
-* Third sector jobs
-* Policy & news
-* Events & campaigns 
-* Support
-* About us
+* Your charity
+* Jobs & training
+* Services
+* Projects & campaigns 
+* Policy & resources
 
 ### Full Navigation Structure
 
-*   [Running your organisation](http://www.scvo.org.uk/running-your-organisation/)
+*   [Your charity](http://www.scvo.org.uk/running-your-organisation/ and http://www.scvo.org.uk/setting-up-a-charity/ )
     *   [Good governance](http://www.scvo.org.uk/running-your-organisation/good-governance/)
         *   [Good governance – roles and responsibilities](http://www.scvo.org.uk/running-your-organisation/good-governance/governance-roles-and-responsibilities/)
         *   [Good governance – recruitment and induction](http://www.scvo.org.uk/running-your-organisation/good-governance/governance-recruitment-and-induction/)
@@ -165,9 +164,10 @@ Prototype top-level navigation:
 
 ### Other Links
 
-*   [Media centre](http://www.scvo.org.uk/media-centre/)
+*   [News](http://www.scvo.org.uk/media-centre/)
 *   [About us](http://www.scvo.org.uk/about-us/)
 *   [Contact us](http://www.scvo.org.uk/contact-us)
+*   [Join us] (http://www.scvo.org.uk/join-us/)
 *   [Terms & conditions](http://www.scvo.org.uk/long-form-posts/website-terms-conditions/)
 *   [Privacy & cookies policy](http://www.scvo.org.uk/long-form-posts/privacy-cookies-policy/)
 *   [House rules for commenting & engaging](http://www.scvo.org.uk/posts/house-rules-for-commenting-engaging/)
