@@ -168,7 +168,7 @@ Prototype top-level navigation:
 *   [News](http://www.scvo.org.uk/media-centre/)
 *   [About us](http://www.scvo.org.uk/about-us/)
 *   [Contact us](http://www.scvo.org.uk/contact-us)
-*   [Join us] (http://www.scvo.org.uk/join-us/)
+*   [Join us](http://www.scvo.org.uk/join-us/)
 *   [Terms & conditions](http://www.scvo.org.uk/long-form-posts/website-terms-conditions/)
 *   [Privacy & cookies policy](http://www.scvo.org.uk/long-form-posts/privacy-cookies-policy/)
 *   [House rules for commenting & engaging](http://www.scvo.org.uk/posts/house-rules-for-commenting-engaging/)
